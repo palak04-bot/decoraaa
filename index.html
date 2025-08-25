@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decoraa - DIY Decor Kits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Decoraa</h1>
+    <nav>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="dropdown">
+          <a href="#">Account</a>
+          <div class="dropdown-content">
+            <form id="signupForm">
+              
+</form>
+
+          </div>
+        </li>
+        <li><a href="#" id="cartBtn">🛒</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>DIY Kits for Every Celebration</h2>
+    <p>From birthdays to weddings, Decoraa brings festive vibes straight to your home with ready-to-use decoration kits.</p>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products">
+    <h2>Our Categories</h2>
+
+    <!-- Birthday -->
+    <h3 class="category-title">🎂 Birthday Kits</h3>
+    <div class="product-grid">
+      <div class="product">
+        <img src="birthday img.jpg" alt="Birthday Basic">
+        <h4>Birthday Kit Basic</h4><p>₹999</p>
+        <button onclick="addToCart('Birthday Kit Basic',999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="birthday-balloons-6.webp" alt="Birthday Deluxe">
+        <h4>Birthday Kit Deluxe</h4><p>₹1999</p>
+        <button onclick="addToCart('Birthday Kit Deluxe',1999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="image2-82.jpg" alt="Birthday Premium">
+        <h4>Birthday Kit Premium</h4><p>₹2999</p>
+        <button onclick="addToCart('Birthday Kit Premium',2999)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Anniversary -->
+    <h3 class="category-title">💞 Anniversary Kits</h3>
+    <div class="product-grid">
+      <div class="product">
+        <img src="anniversary.webp" alt="Anniversary Basic">
+        <h4>Anniversary Kit Basic</h4><p>₹999</p>
+        <button onclick="addToCart('Anniversary Kit Basic',999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="1690969189_original.jpg" alt="Anniversary Deluxe">
+        <h4>Anniversary Kit Deluxe</h4><p>₹1999</p>
+        <button onclick="addToCart('Anniversary Kit Deluxe',1999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="25Anniversary-Decoration.jpg" alt="Anniversary Premium">
+        <h4>Anniversary Kit Premium</h4><p>₹2999</p>
+        <button onclick="addToCart('Anniversary Kit Premium',2999)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At Decoraa, we believe celebrations should be joyful, stress-free, and unforgettable. 
+      That’s why we design curated DIY décor kits tailored for every occasion — birthdays, anniversaries, weddings, and more. 
+      Our kits are thoughtfully crafted with premium materials, easy instructions, and trendy pastel themes to suit every style. 
+      Whether it’s a cozy family gathering or a grand celebration, Decoraa makes it simple to bring beauty and magic to your special day. 
+      We’re not just selling kits — we’re helping create memories that last a lifetime.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: ₹<span id="cartTotal">0</span></p>
+    <button onclick="closeCart()">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
